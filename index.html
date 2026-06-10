@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nadeen Mohamed | Software Tester</title>
+  <meta name="description" content="Nadeen Mohamed – Junior Software Testing Engineer skilled in manual and automated testing, ISTQB, Postman, Selenium." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+      <link rel="icon"  href="nadeen.ico" />
+
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">
+        <span class="logo-bracket">&lt;</span><span data-en="Nadeen" data-ar="نادين">Nadeen</span><span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav__list" id="navList">
+        <li><a href="#home"  class="nav__link active-link" data-en="Home"       data-ar="الرئيسية">Home</a></li>
+        <li><a href="#about"   class="nav__link"             data-en="About"      data-ar="عني">About</a></li>
+        <li><a href="#education"  class="nav__link"             data-en="Education"  data-ar="التعليم">Education</a></li>
+        <li><a href="#skills"     class="nav__link"             data-en="Skills"     data-ar="المهارات">Skills</a></li>
+        <li><a href="#experience" class="nav__link"             data-en="Experience" data-ar="الخبرة">Experience</a></li>
+        <li><a href="#projects"   class="nav__link"             data-en="Projects"   data-ar="المشاريع">Projects</a></li>
+        <li><a href="#services"   class="nav__link"             data-en="Services"   data-ar="الخدمات">Services</a></li>
+        <li><a href="#feedback"   class="nav__link"             data-en="Feedback"   data-ar="آراء">Feedback</a></li>
+        <li><a href="#contact"    class="nav__link"             data-en="Contact"    data-ar="تواصل">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <!-- Language Toggle -->
+        <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+          <span class="lang-en">AR</span>
+          <span class="lang-ar" style="display:none">EN</span>
+        </button>
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <a href="#contact" class="btn btn--outline nav__cta" data-en="Let's Talk" data-ar="تواصل معي">Let's Talk</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <button class="drawer-close" id="drawerClose" aria-label="Close menu"><i class="fas fa-times"></i></button>
+      <ul class="drawer-list">
+        <li><a href="#home"       class="drawer-link" data-en="Home"       data-ar="الرئيسية">Home</a></li>
+        <li><a href="#about"      class="drawer-link" data-en="About"      data-ar="عني">About</a></li>
+        <li><a href="#education"  class="drawer-link" data-en="Education"  data-ar="التعليم">Education</a></li>
+        <li><a href="#skills"     class="drawer-link" data-en="Skills"     data-ar="المهارات">Skills</a></li>
+        <li><a href="#experience" class="drawer-link" data-en="Experience" data-ar="الخبرة">Experience</a></li>
+        <li><a href="#projects"   class="drawer-link" data-en="Projects"   data-ar="المشاريع">Projects</a></li>
+        <li><a href="#services"   class="drawer-link" data-en="Services"   data-ar="الخدمات">Services</a></li>
+        <li><a href="#feedback"   class="drawer-link" data-en="Feedback"   data-ar="آراء">Feedback</a></li>
+        <li><a href="#contact"    class="drawer-link" data-en="Contact"    data-ar="تواصل">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero section" id="home">
+      <div class="hero__bg-blob blob1"></div>
+      <div class="hero__bg-blob blob2"></div>
+      <div class="container hero__container">
+        <div class="hero__content">
+          <p class="hero__greeting" data-en="👋 Hello, I'm" data-ar="👋 مرحباً، أنا">👋 Hello, I'm</p>
+          <h1 class="hero__name" data-en="Nadeen Mohamed" data-ar="نادين محمد">Nadeen Mohamed</h1>
+          <h2 class="hero__title">
+            <span class="title-static" data-en="Software " data-ar="مهندسة ">Software </span>
+            <span class="cursor-blink" id="typedText"></span>
+          </h2>
+          <p class="hero__desc"
+            data-en="Junior Software Testing Engineer passionate about delivering high-quality software through meticulous manual and automated testing. Seeking to apply and grow my skills in a dynamic organization."
+            data-ar="مهندسة اختبار برمجيات  ، شغوفة بتقديم برمجيات عالية الجودة من خلال الاختبار اليدوي والآلي الدقيق. أسعى لتطبيق مهاراتي والنمو في مؤسسة ديناميكية.">
+            Junior Software Testing Engineer passionate about delivering high-quality software through meticulous manual and automated testing. Seeking to apply and grow my skills in a dynamic organization.
+          </p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary" data-en="Get In Touch" data-ar="تواصل معي">Get In Touch</a>
+            <a href="https://drive.google.com/file/d/10oX5OmxwwSKlZgHwEx-Rr_06ZX177I1r/view?usp=sharing" target="_blank" class="btn btn--outline" data-en="Download My Resume" data-ar="حمل سيرتى الذاتية  ">Download My Resume</a>
+          </div>
+          <div class="social-links">
+              <a class="social-link" href="https://github.com/Nadeen-MO306" aria-label="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+              <a class="social-link" href="https://www.linkedin.com/in/nadein-mostafa85/"  aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="avatar-ring">
+            <div class="avatar-inner">
+              <div class="avatar-initials">NM</div>
+              <div class="orbit-icon o1"><i class="fas fa-bug"></i></div>
+              <div class="orbit-icon o2"><i class="fas fa-check-circle"></i></div>
+              <div class="orbit-icon o3"><i class="fas fa-code"></i></div>
+              <div class="orbit-icon o4"><i class="fas fa-flask"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+        <span data-en="Scroll Down" data-ar="اسحب للأسفل">Scroll Down</span>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-en="Get To Know Me" data-ar="تعرف علي">Get To Know Me</span>
+          <h2 class="section__title"><span data-en="About " data-ar="من ">About </span><span class="gradient-text" data-en="Me" data-ar="أنا">Me</span></h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__visual">
+            <div class="about__card glow-card">
+              <div class="about__avatar-big">NM</div>
+              <div class="about__badge badge--purple" data-en="Open To Work" data-ar="متاحة للعمل">Open To Work</div>
+              <div class="about__stats">
+                <div class="stat-item">
+                  <span class="stat-num">3+</span>
+                  <span class="stat-label" data-en="Years Exp." data-ar="سنوات خبرة">Years Exp.</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                  <span class="stat-num">5+</span>
+                  <span class="stat-label" data-en="Projects" data-ar="مشاريع">Projects</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                  <span class="stat-num">10+</span>
+                  <span class="stat-label" data-en="Certificates" data-ar="شهادات">Certificates</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__content">
+            <p class="about__text"
+              data-en="I'm a <strong>Junior Software Testing Engineer</strong> based in <strong> Egypt</strong>, with a Bachelor's degree in Computer and Artificial Intelligence from Benha University."
+              data-ar="أنا <strong>مهندسة اختبار برمجيات </strong> مقيمة في <strong> مصر</strong>، حاصلة على بكالوريوس في الحاسبات والذكاء الاصطناعي من جامعة بنها.">
+              I'm a <strong>Junior Software Testing Engineer</strong> based in <strong>Tanta, Egypt</strong>, with a Bachelor's degree in Computer and Artificial Intelligence from Benha University.
+            </p>
+            <p class="about__text"
+              data-en="My journey in QC has allowed me to work across <strong>manual testing, automation, API testing</strong>, and cross-browser compatibility validation. I've contributed to testing payment systems, CRM platforms, and web applications."
+              data-ar="رحلتي في ضمان الجودة أتاحت لي العمل في <strong>الاختبار اليدوي والآلي واختبار الـ API</strong> والتوافق عبر المتصفحات. شاركت في اختبار أنظمة الدفع ومنصات CRM والتطبيقات الويب.">
+              My journey in QC has allowed me to work across <strong>manual testing, automation, API testing</strong>, and cross-browser compatibility validation. I've contributed to testing payment systems, CRM platforms, and web applications.
+            </p>
+           
+            <p class="about__text"
+              data-en=" I am preparing for the <strong>ISTQB Foundation Level V4 (CTFL) certification</strong> to further strengthen my expertise in software testing standards, test design techniques, and quality assurance methodologies."
+              data-ar="أنا أستعد لحصص ISTQB Foundation Level (CTFL) لتعزيز خبرتي في معايير اختبار البرمجيات وتقنيات تصميم الاختبارات ومنهجيات ضمان الجودة.">
+              I am preparing for the <strong>ISTQB Foundation Level V4 (CTFL) certification</strong> to further strengthen my expertise in software testing standards, test design techniques, and quality assurance methodologies.
+            </p>
+           
+            <div class="about__info-grid">
+              <div class="info-chip"><i class="fas fa-language"></i> <span data-en="Arabic & English" data-ar="عربي وإنجليزي">Arabic & English</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION & CERTIFICATIONS ===== -->
+    <section class="section section--alt" id="education">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-en="My Background" data-ar="خلفيتي">My Background</span>
+          <h2 class="section__title">
+            <span data-en="Education & " data-ar="التعليم و">Education & </span>
+            <span class="gradient-text" data-en="Certifications" data-ar="الشهادات">Certifications</span>
+          </h2>
+        </div>
+
+        <div class="edu__grid">
+          <div class="edu__col">
+            <h3 class="edu__col-title"><i class="fas fa-graduation-cap"></i> <span data-en="Education" data-ar="التعليم">Education</span></h3>
+
+            <div class="edu__card glow-card">
+              <div class="edu__card-header">
+                <div class="edu__icon"><img src="BFCAI.jpg"></div>
+                <div>
+                  <h4 data-en="Bachelor of Computer & AI" data-ar="بكالوريوس الحاسب والذكاء الاصطناعي">Bachelor of Computer & AI</h4>
+                  <p class="edu__school" data-en="Benha University" data-ar="جامعة بنها">Benha University</p>
+                </div>
+              </div>
+              <div class="edu__meta">
+                <span><i class="fas fa-calendar"></i> <span data-en="Oct 2018 – Jul 2022" data-ar="أكتوبر 2018 – يوليو 2022">Oct 2018 – Jul 2022</span></span>
+                <span><i class="fas fa-map-marker-alt"></i> <span data-en="Banha, Egypt" data-ar="بنها، مصر">Banha, Egypt</span></span>
+              </div>
+              <ul class="edu__achievements">
+                <li><i class="fas fa-star"></i> <span data-en="GPA: Very Good (3.72 / 4+)" data-ar="المعدل: جيد جداً (3.72 / 4+)">GPA: Very Good (3.72 / 4+)</span></li>
+                <li><i class="fas fa-trophy"></i> <span data-en="Graduation Project: Excellent" data-ar="مشروع التخرج: ممتاز">Graduation Project: Excellent</span></li>
+                <li><i class="fas fa-laptop-code"></i> <span data-en="Faculty of Computer & Artificial Intelligence" data-ar="كلية الحاسبات والذكاء الاصطناعي">Faculty of Computer & Artificial Intelligence</span></li>
+              </ul>
+            </div>
+
+            <div class="edu__card glow-card">
+              <div class="edu__card-header">
+                <div class="edu__icon"><img src="DEPI.png"></div>
+                <div>
+                  <h4 data-en="DEPI – Digital Egypt Pioneers Initiative" data-ar="DEPI – مبادرة رواد مصر الرقمية">DEPI – Digital Egypt Pioneers Initiative</h4>
+                  <p class="edu__school" data-en="Ministry of Communications & IT (AMIT)" data-ar="وزارة الاتصالات وتكنولوجيا المعلومات">Ministry of Communications & IT (MCIT)</p>
+                </div>
+              </div>
+              <div class="edu__meta">
+                <span><i class="fas fa-calendar"></i> <span data-en="May 2024 – Dec 2024" data-ar="مايو 2024 – ديسمبر 2024">May 2024 – Dec 2024</span></span>
+              </div>
+              <ul class="edu__achievements">
+                <li><i class="fas fa-star"></i> <span data-en="Software Testing Track" data-ar="مسار اختبار البرمجيات">Software Testing Track</span></li>
+                <li><i class="fas fa-trophy"></i> <span data-en="Graduation Project – OpenCart (Excellent)" data-ar="مشروع التخرج – OpenCart (ممتاز)">Graduation Project – OpenCart (Excellent)</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="edu__col">
+            <h3 class="edu__col-title"><i class="fas fa-certificate"></i> <span data-en="Certifications" data-ar="الشهادات">Certifications</span></h3>
+            <div class="cert__card glow-card">
+              <div class=""><div class="loader"></div></div>
+              <div>
+                <h4 data-en="ISTQB Foundation Level v4 Certification" data-ar="شهادة المستوى التأسيسي ISTQB الإصدار ">ISTQB Foundation Level v4 Certification</h4>
+                    <span class="cert__date" data-en="Coming Soon" data-ar="قريبًا">Comming Soon</span>
+              </div>
+            </div>
+            <div class="cert__card glow-card">
+              <div class="cert__icon"><img src="DEPI.png"></div>
+              <div>
+                <h4 data-en="Software Tester – Software Development" data-ar="مختبر برمجيات – تطوير البرمجيات">Software Tester – Software Development</h4>
+                <p data-en="Digital Egypt Pioneers Initiative (DEPI)" data-ar="مبادرة رواد مصر الرقمية (DEPI)">Digital Egypt Pioneers Initiative (DEPI)</p>
+                <span class="cert__date" data-en="May 2025" data-ar="مايو 2025">May 2025</span>
+              </div>
+            </div>
+
+
+            <div class="cert__card glow-card">
+              <div class="cert__icon"><img src="cisco.png"></div>
+              <div>
+                <h4 data-en="Programming Essentials in C++" data-ar="أساسيات البرمجة بلغة C++">Programming Essentials in C++</h4>
+                <p data-en="Cisco – Dr. Ahmed Taha & Dr. Mohammed Taha" data-ar="سيسكو – د. أحمد طه ود. محمد طه">Cisco – Dr. Ahmed Taha & Dr. Mohammed Taha</p>
+                <span class="cert__date" data-en="September 2019" data-ar="سبتمبر 2019">September 2019</span>
+              </div>
+            </div>
+
+            <div class="cert__card glow-card">
+              <div class="cert__icon"><img src="CCNA.png"></div>
+              <div>
+                <h4 data-en="CCNA – Introduction to Networking" data-ar="CCNA – مقدمة في الشبكات">CCNA – Introduction to Networking</h4>
+                <p data-en="Cisco – Offline Course" data-ar="سيسكو – دورة حضورية">Cisco – Offline Course</p>
+                <span class="cert__date" data-en="September 2019" data-ar="سبتمبر 2019">September 2019</span>
+              </div>
+            </div>
+
+            <div class="cert__card glow-card">
+              <div class="cert__icon"><img src="iti.jpg"></div>
+              <div>
+                <h4 data-en="Dot Net Development (C#)" data-ar="تطوير دوت نت (C#)">Dot Net Development (C#)</h4>
+                <p data-en="Information Technology Institute (ITI)" data-ar="معهد تكنولوجيا المعلومات (ITI)">Information Technology Institute (ITI)</p>
+                <span class="cert__date" data-en="2019" data-ar="2019">2019</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-en="What I Know" data-ar="ما أتقنه">What I Know</span>
+          <h2 class="section__title"><span data-en="My " data-ar="مهاراتي ">My </span><span class="gradient-text" data-en="Skills" data-ar="">Skills</span></h2>
+        </div>
+
+        <p class="skills__intro"
+          data-en="I combine a solid technical foundation in software testing with strong communication and teamwork skills, enabling me to deliver quality across every stage of the SDLC."
+          data-ar="أجمع بين أساس تقني متين في اختبار البرمجيات ومهارات تواصل وعمل جماعي قوية، مما يمكّنني من تقديم الجودة في كل مرحلة من مراحل دورة تطوير البرمجيات.">
+          I combine a solid technical foundation in software testing with strong communication and teamwork skills, enabling me to deliver quality across every stage of the SDLC.
+        </p>
+
+        <div class="tabs">
+          <button class="tab-btn active" data-tab="testing"   id="tab-testing"   data-en="🧪 Testing"    data-ar="🧪 الاختبار">🧪 Testing</button>
+          <button class="tab-btn"        data-tab="technical" id="tab-technical" data-en="💻 Technical"  data-ar="💻 التقنية">💻 Technical</button>
+          <button class="tab-btn"        data-tab="tools"     id="tab-tools"     data-en="🔧 Tools"      data-ar="🔧 الأدوات">🔧 Tools</button>
+          <button class="tab-btn"        data-tab="soft"      id="tab-soft"      data-en="🤝 Soft Skills" data-ar="🤝 المهارات الشخصية">🤝 Soft Skills</button>
+        </div>
+
+        <div class="tab-content active" id="tab-content-testing">
+          <div class="skills__grid">
+            <div class="skill-chip"><i class="fas fa-clipboard-check"></i> <span data-en="Manual Testing"         data-ar="الاختبار اليدوي">Manual Testing</span></div>
+            <div class="skill-chip"><i class="fas fa-robot"></i>           <span data-en="Automation Testing"     data-ar="الاختبار الآلي">Automation Testing</span></div>
+            <div class="skill-chip"><i class="fas fa-vial"></i>            <span data-en="Functional Testing"     data-ar="الاختبار الوظيفي">Functional Testing</span></div>
+            <div class="skill-chip"><i class="fas fa-redo"></i>            <span data-en="Regression Testing"     data-ar="اختبار الانحدار">Regression Testing</span></div>
+            <div class="skill-chip"><i class="fas fa-user-check"></i>      <span data-en="UAT Testing"            data-ar="اختبار القبول">UAT Testing</span></div>
+            <div class="skill-chip"><i class="fas fa-plug"></i>            <span data-en="API Testing"            data-ar="اختبار API">API Testing</span></div>
+            <div class="skill-chip"><i class="fas fa-globe"></i>           <span data-en="Cross-Browser Testing"  data-ar="اختبار المتصفحات">Cross-Browser Testing</span></div>
+            <div class="skill-chip"><i class="fas fa-file-alt"></i>        <span data-en="Test Case Writing"      data-ar="كتابة حالات الاختبار">Test Case Writing</span></div>
+            <div class="skill-chip"><i class="fas fa-bug"></i>             <span data-en="Bug Reporting"          data-ar="الإبلاغ عن الأخطاء">Bug Reporting</span></div>
+            <div class="skill-chip"><i class="fas fa-book"></i>            <span data-en="ISTQB Foundation"       data-ar="ISTQB أساسيات">ISTQB Foundation</span></div>
+            <div class="skill-chip"><i class="fas fa-search"></i>          <span data-en="Static Testing"         data-ar="الاختبار الساكن">Static Testing</span></div>
+            <div class="skill-chip"><i class="fas fa-mobile-alt"></i>      <span data-en="Mobile App Testing"     data-ar="اختبار التطبيقات">Mobile App Testing</span></div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-content-technical">
+          <div class="skills__grid">
+            <div class="skill-chip"><i class="fab fa-html5"></i>           <span>HTML5</span></div>
+            <div class="skill-chip"><i class="fab fa-css3-alt"></i>        <span>CSS3</span></div>
+            <div class="skill-chip"><i class="fab fa-python"></i>          <span>Python</span></div>
+            <div class="skill-chip"><i class="fab fa-java"></i>            <span>Java</span></div>
+            <div class="skill-chip"><i class="fas fa-code"></i>            <span>C++</span></div>
+            <div class="skill-chip"><i class="fas fa-database"></i>        <span>MySQL</span></div>
+            <div class="skill-chip"><i class="fas fa-object-group"></i>    <span>OOP</span></div>
+            <div class="skill-chip"><i class="fas fa-hashtag"></i>         <span>C# / .NET</span></div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-content-tools">
+          <div class="skills__grid">
+            <div class="skill-chip"><i class="fas fa-paper-plane"></i>    <span>Postman</span></div>
+            
+            <div class="skill-chip"><i class="fas fa-tasks"></i>          <span>ClickUp</span></div>
+         
+            <div class="skill-chip"><i class="fab fa-git-alt"></i>        <span>Git</span></div>
+            <div class="skill-chip"><i class="fab fa-github"></i>         <span>GitHub</span></div>
+            <div class="skill-chip"><i class="fas fa-brain"></i>          <span>IntelliJ IDEA</span></div>
+            <div class="skill-chip"><i class="fab fa-microsoft"></i>      <span data-en="MS Office" data-ar="أوفيس">MS Office</span></div>
+            <div class="skill-chip"><i class="fas fa-pencil-ruler"></i>   <span>Figma</span></div>
+            
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-content-soft">
+          <div class="skills__grid">
+            <div class="skill-chip"><i class="fas fa-comments"></i>     <span data-en="Communication"   data-ar="التواصل">Communication</span></div>
+            <div class="skill-chip"><i class="fas fa-users"></i>        <span data-en="Team Working"     data-ar="العمل الجماعي">Team Working</span></div>
+            <div class="skill-chip"><i class="fas fa-user-tie"></i>     <span data-en="Leadership"       data-ar="القيادة">Leadership</span></div>
+            <div class="skill-chip"><i class="fas fa-lightbulb"></i>    <span data-en="Decision Making"  data-ar="اتخاذ القرار">Decision Making</span></div>
+            <div class="skill-chip"><i class="fas fa-fire"></i>         <span data-en="Self-Motivation"  data-ar="الدافع الذاتي">Self-Motivation</span></div>
+            <div class="skill-chip"><i class="fas fa-handshake"></i>    <span data-en="Responsibility"   data-ar="المسؤولية">Responsibility</span></div>
+            <div class="skill-chip"><i class="fas fa-clock"></i>        <span data-en="Time Management"  data-ar="إدارة الوقت">Time Management</span></div>
+            <div class="skill-chip"><i class="fas fa-search"></i>       <span data-en="Attention to Detail" data-ar="الدقة في التفاصيل">Attention to Detail</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WORK EXPERIENCE ===== -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-en="Career Journey" data-ar="مسيرتي المهنية">Career Journey</span>
+          <h2 class="section__title"><span data-en="Work " data-ar="خبرة ">Work </span><span class="gradient-text" data-en="Experience" data-ar="العمل">Experience</span></h2>
+        </div>
+
+        <div class="timeline">
+
+          <!-- Job 1 -->
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card glow-card">
+              <div class="job__header">
+                <div>
+                  <h3 class="job__title" data-en="Quality Control Specialist" data-ar="أخصائية ضبط الجودة">Quality Control Specialist</h3>
+                  <p class="job__company"><i class="fas fa-building"></i> <span data-en="Damen Electronic Payments Company" data-ar="شركة ضامن للمدفوعات الإلكترونية">Damen Electronic Payments Company</span></p>
+                </div>
+                <div class="job__meta">
+                  <span class="badge badge--purple" data-en="Present" data-ar="حالياً">Present</span>
+                  <span class="job__type" data-en="Manual Testing" data-ar="اختبار يدوي">Manual Testing</span>
+                </div>
+              </div>
+              <div class="job__period">
+                <i class="fas fa-calendar"></i>
+                <span data-en="Jun 2025 – Present" data-ar="يونيو 2025 – حالياً">Jun 2025 – Present</span>
+                &nbsp;|&nbsp;
+                <i class="fas fa-map-marker-alt"></i>
+                <span data-en=" Egypt" data-ar="مصر"> Egypt</span>
+              </div>
+              <div class="car-grid">
+                <div class="car-block challenge">
+                  <h5><i class="fas fa-bullseye"></i> <span data-en="Scope" data-ar="النطاق">Scope</span></h5>
+                  <p data-en="Testing payment systems, CRM modules, merchant apps (Postpaid - Prepaid Water, NFC Gas Meter, POS (Pointing System)) across mobile and web platforms."
+                     data-ar="اختبار أنظمة الدفع ووحدات CRM وتطبيقات التجار (مياه مسبقة الدفع، عداد الغاز NFC، ALES ETA) عبر المنصات المحمولة والويب.">
+                    Testing payment systems, CRM modules, merchant apps (Postpaid - Prepaid Water, NFC Gas Meter, POS (Pointing System)) across mobile and web platforms.
+                  </p>
+                </div>
+                <div class="car-block action">
+                  <h5><i class="fas fa-cogs"></i> <span data-en="Actions" data-ar="الإجراءات">Actions</span></h5>
+                  <ul>
+                    <li data-en="Conducted functional, regression, and UAT testing for mobile/web apps" data-ar="أجريت اختبارات وظيفية وانحدار وقبول للتطبيقات المحمولة والويب">Conducted functional, regression, and UAT testing for mobile/web apps</li>
+                    <li data-en="Tested NFC & OTP payment flows for Visa cards" data-ar="اختبرت تدفقات دفع NFC وOTP لبطاقات فيزا">Tested NFC & OTP payment flows for Visa cards</li>
+                    <li data-en="Logged & tracked bugs in ClickUp with detailed documentation" data-ar="سجلت وتتبعت الأخطاء في ClickUp بتوثيق مفصل">Logged & tracked bugs in ClickUp with detailed documentation</li>
+                    <li data-en="Prepared test plans comparing expected vs actual results from Figma designs" data-ar="أعددت خطط اختبار للمقارنة بين النتائج المتوقعة والفعلية من تصاميم Figma">Prepared test plans comparing expected vs actual results from Figma designs</li>
+                  </ul>
+                </div>
+                <div class="car-block result">
+                  <h5><i class="fas fa-check-circle"></i> <span data-en="Result" data-ar="النتيجة">Result</span></h5>
+                  <p data-en="Collaborated with developers to fix defects and validate error handling, ensuring compliance with payment and security standards."
+                     data-ar="تعاونت مع المطورين لإصلاح العيوب والتحقق من معالجة الأخطاء، وضمان الامتثال لمعايير الدفع والأمان.">
+                    Collaborated with developers to fix defects and validate error handling, ensuring compliance with payment and security standards.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 2 -->
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card glow-card">
+              <div class="job__header">
+                <div>
+                  <h3 class="job__title" data-en="Global Data Scientist – QC Tester" data-ar="مختبرة جودة – عالمة بيانات">Global Data Scientist – Freelance Manual Testing  </h3>
+                  <p class="job__company"><i class="fas fa-building"></i> <span data-en="Global Data Scientist (GDS)" data-ar="Global Data Scientist (GDS)">Global Data Scientist (GDS)</span></p>
+                </div>
+                <div class="job__meta">
+                  <span class="job__type" data-en="Cross-Browser Testing" data-ar="اختبار متصفحات">Cross-Browser Testing</span>
+                </div>
+              </div>
+              <div class="job__period">
+                <i class="fas fa-calendar"></i>
+                <span data-en="Jan 2024 – Jan 2025" data-ar="يناير 2024 – يناير 2025">Jan 2024 – Jan 2025</span>
+                &nbsp;|&nbsp;
+                <i class="fas fa-map-marker-alt"></i>
+                <span data-en="Tanta, Egypt" data-ar="طنطا، مصر">Tanta, Egypt</span>
+              </div>
+              <div class="car-grid">
+                <div class="car-block challenge">
+                  <h5><i class="fas fa-bullseye"></i> <span data-en="Scope" data-ar="النطاق">Scope</span></h5>
+                  <p data-en="Ensuring cross-browser compatibility and functional integrity of multiple web applications across Safari, Chrome, and Firefox."
+                     data-ar="ضمان توافق المتصفحات والسلامة الوظيفية لتطبيقات ويب متعددة عبر Safari وChrome وFirefox.">
+                    Ensuring cross-browser compatibility and functional integrity of multiple web applications across Safari, Chrome, and Firefox.
+                  </p>
+                </div>
+                <div class="car-block action">
+                  <h5><i class="fas fa-cogs"></i> <span data-en="Actions" data-ar="الإجراءات">Actions</span></h5>
+                  <ul>
+                    <li data-en="Used PMG tool to test across major browsers" data-ar="استخدمت أداة PMG للاختبار عبر المتصفحات الرئيسية">Used PMG tool to test across major browsers</li>
+                     <ul>
+                    <li data-en="Manual test execution and bug reporting" data-ar="تنفيذ الاختبارات اليدوية والإبلاغ عن الأخطاء">Manual test execution and bug reporting</li>
+                    <li data-en="Performed functional & Non functional, and Usability testing to validate website features" data-ar="أجريت اختبارات وظيفية وتقنية للتحقق من ميزات المواقع">Performed functional & Non functional, and Usability testing to validate website features</li>
+                    <li data-en="Documented test results and identified issues" data-ar="وثقت نتائج الاختبار وحددت المشكلات">Documented test results and identified issues</li>
+                  </ul>
+                </div>
+                <div class="car-block result">
+                  <h5><i class="fas fa-check-circle"></i> <span data-en="Result" data-ar="النتيجة">Result</span></h5>
+                  <p data-en="Provided detailed feedback for improvements, ensuring consistent user experience across all platforms."
+                     data-ar="قدمت ملاحظات مفصلة للتحسين، وضمنت تجربة مستخدم متسقة عبر جميع المنصات.">
+                    Provided detailed feedback for improvements, ensuring consistent user experience across all platforms.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 3 -->
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card glow-card">
+              <div class="job__header">
+                <div>
+                  <h3 class="job__title" data-en="Software Testing Trainee" data-ar="متدربة اختبار برمجيات">Software Testing Trainee</h3>
+                  <p class="job__company"><i class="fas fa-building"></i> <span data-en="Ministry of Communications & IT (DEPI)" data-ar="وزارة الاتصالات وتكنولوجيا المعلومات (DEPI)">Ministry of Communications & IT (DEPI)</span></p>
+                </div>
+                <div class="job__meta">
+                  <span class="job__type" data-en="Training" data-ar="تدريب">Training</span>
+                </div>
+              </div>
+              <div class="job__period">
+                <i class="fas fa-calendar"></i>
+                <span data-en="Jun 2024 – Dec 2024" data-ar="يونيو 2024 – ديسمبر 2024">Jun 2024 – Dec 2024</span>
+              </div>
+              <div class="car-grid">
+                <div class="car-block action">
+                  <h5><i class="fas fa-cogs"></i> <span data-en="Training Focus" data-ar="محاور التدريب">Training Focus</span></h5>
+                  <ul>
+                    <li data-en="ISTQB Foundation Level – Test Cases & Bug Reports (Manual)" data-ar="ISTQB Foundation Level – حالات الاختبار وتقارير الأخطاء (يدوي)">ISTQB Foundation Level – Test Cases & Bug Reports (Manual)</li>
+                    <li data-en="API Testing with Postman" data-ar="اختبار API باستخدام Postman">API Testing with Postman</li>
+                    <li data-en="Automation Testing with Selenium & IntelliJ IDEA" data-ar="الاختبار الآلي بـ Selenium وIntelliJ IDEA">Automation Testing with Selenium & IntelliJ IDEA</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 4 -->
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card glow-card">
+              <div class="job__header">
+                <div>
+                  <h3 class="job__title" data-en="Web Development Trainee" data-ar="متدربة تطوير ويب">Web Development Trainee</h3>
+                  <p class="job__company"><i class="fas fa-university"></i> <span data-en="Benha University – Summer Training" data-ar="جامعة بنها – تدريب صيفي">Benha University – Summer Training</span></p>
+                </div>
+                <div class="job__meta">
+                  <span class="job__type" data-en="Internship" data-ar="تدريب">Internship</span>
+                </div>
+              </div>
+              <div class="job__period">
+                <i class="fas fa-calendar"></i>
+                <span data-en="Sep 2021 – Jan 2022" data-ar="سبتمبر 2021 – يناير 2022">Sep 2021 – Jan 2022</span>
+                &nbsp;|&nbsp;
+                <i class="fas fa-map-marker-alt"></i>
+                <span data-en="Banha, Egypt" data-ar="بنها، مصر">Banha, Egypt</span>
+              </div>
+              <div class="car-grid">
+                <div class="car-block action">
+                  <h5><i class="fas fa-cogs"></i> <span data-en="Focus" data-ar="التركيز">Focus</span></h5>
+                  <ul>
+                    <li data-en="HTML, CSS fundamentals and web design" data-ar="أساسيات HTML وCSS وتصميم الويب">HTML, CSS fundamentals and web design</li>
+                    <li data-en="Hands-on web development projects" data-ar="مشاريع تطوير ويب تطبيقية">Hands-on web development projects</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /timeline -->
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-en="What I've Built" data-ar="ما أنجزته">What I've Built</span>
+          <h2 class="section__title"><span data-en="Recent " data-ar="أحدث ">Recent </span><span class="gradient-text" data-en="Projects" data-ar="المشاريع">Projects</span></h2>
+        </div>
+
+        <div class="projects__grid">
+          <div class="project__card glow-card">
+            <a href="https://github.com/Nadeen-MO306/opencartproject_Automation_TESTNG_DPEI" target="_blank" style="color: inherit; text-decoration: none;">
+            <div class="project__top">
+              <div class="project__icon-big"><img src="DEPI.png"></img></div>
+              <div class="project__badges">
+                <span class="badge badge--purple" data-en="Excellent Grade" data-ar="تقدير ممتاز">Excellent Grade</span>
+                <span class="badge badge--outline" data-en="DEPI Graduation" data-ar="مشروع تخرج DEPI">DEPI Graduation</span>
+              </div>
+            </div>
+            
+            <h3 class="project__title" data-en="OpenCart –  Testing Platform" data-ar="OpenCart – منصة اختبار  ">
+                OpenCart –  Testing Platform
+            </h3>
+            <p class="project__subtitle" data-en="DEPI Graduation Project | Software Testing" data-ar="مشروع تخرج DEPI | اختبار البرمجيات">DEPI Graduation Project | Software Testing</p>
+            <div class="car-grid">
+              <div class="car-block challenge">
+                <h5><i class="fas fa-question-circle"></i> <span data-en="Challenge" data-ar="التحدي">Challenge</span></h5>
+                <p data-en="Automated testing of the OpenCart e-commerce website using Java, Selenium WebDriver, TestNG, Maven, and Page Object Model (POM). Automated key user journeys including registration, login, product search, cart management, and checkout."
+                   data-ar="اختبار آلي لموقع التجارة الإلكترونية OpenCart باستخدام Java وSelenium WebDriver وTestNG وMaven ونموذج كائن الصفحة (POM). أتمتة مسارات المستخدم الرئيسية، بما في ذلك التسجيل، وتسجيل الدخول، والبحث عن المنتجات، وإدارة سلة التسوق، وإتمام عملية الشراء. تطوير نصوص اختبار قابلة لإعادة الاستخدام، وتنفيذ سيناريوهات اختبار إيجابية وسلبية، والتحقق من صحة سلوك واجهة المستخدم باستخدام التأكيدات، وإدارة شفرة المصدر باستخدام Git/GitHub.">
+                  Automated testing of the OpenCart e-commerce website using Java, Selenium WebDriver, TestNG, Maven, and Page Object Model (POM). Automated key user journeys including registration, login, product search, cart management, and checkout. Developed reusable test scripts, executed positive and negative test scenarios, validated UI behavior using assertions, and managed source code with Git/GitHub.
+                </p>
+              </div>
+              <div class="car-block action">
+                <h5><i class="fas fa-cogs"></i> <span data-en="Action" data-ar="الإجراء">Action</span></h5>
+                <ul>
+                  <li data-en="Developed reusable test scripts" data-ar="طورت نصوص اختبار قابلة لإعادة الاستخدام">Developed reusable test scripts</li>
+                  <li data-en="executed positive and negative test scenarios" data-ar="نفيذ سيناريوهات اختبار إيجابية وسلبية">executed positive and negative test scenarios</li>
+                  <li data-en="validated UI behavior using assertions" data-ar="التحقق من صحة سلوك واجهة المستخدم باستخدام التأكيدات.">validated UI behavior using assertions.</li>
+                  
+                  <li data-en="managed source code with Git/GitHub." data-ar="إدارة التعليمات البرمجية المصدرية باستخدام Git/GitHub.">managed source code with Git/GitHub.</li>
+                  
+                </ul>
+              </div>
+              <div class="car-block result">
+                <h5><i class="fas fa-check-circle"></i> <span data-en="Result" data-ar="النتيجة">Result</span></h5>
+                <p data-en="Achieved Excellent grade. The platform passed all quality gates with zero critical defects in the final release."
+                   data-ar="حصلت على تقدير ممتاز. اجتازت المنصة جميع بوابات الجودة بدون عيوب حرجة في الإصدار النهائي.">
+                  Achieved Excellent grade. The platform passed all quality gates with zero critical defects in the final release.
+                </p>
+              </div>
+            </div>
+            <div class="project__tags">
+              <span data-en="Manual Testing" data-ar="اختبار يدوي">Manual Testing</span>
+              <span data-en="Test Planning" data-ar="تخطيط الاختبار">Test Planning</span>
+              <span data-en="Bug Tracking" data-ar="تتبع الأخطاء">Bug Tracking</span>
+              <span data-en="TESTNG " data-ar=" TESTNG ">Bug TESTNG </span>
+              <span data-en="e-commerce" data-ar="التجارة الإلكترونية">e-commerce</span>
+            </div>
+            </a>
+          </div>
+          <div class="project__card glow-card">
+            <a href="https://github.com/Nadeen-MO306/Terllo-Project1andReqres-Project2-APIS-testing2026softwareTestingBootCampTarekRoshdy" target="_blank" style="color: inherit; text-decoration: none;">
+            <div class="project__top">
+              <div class="project__icon-big"><img src="Trello0.png"></img></div>
+              <div class="project__badges">
+                <span class="badge badge--purple" data-en="2026" data-ar="2026">2026</span>
+                <span class="badge badge--outline" data-en="BootCamp Tarek Roshdy" data-ar="طارق رشدي BootCamp ">BootCamp TarekRoshdy</span>
+              </div>
+            </div>
+            
+            <h3 class="project__title" data-en="Terllo-Project1 and Reqres Project2 APIS-Testing" data-ar="مشروع تريلو 1 ومشروع ريكريس 2 - اختبار واجهات برمجة التطبيقات ">
+             Terllo-Project1 and Reqres Project2 APIS-Testing
+            </h3>
+            <p class="project__subtitle" data-en="Trello | API Testing  " data-ar="مشروع  Trello | اختبار واجهة برمجة التطبيقات">Trello | API Testing</p>
+            <div class="car-grid">
+              <div class="car-block challenge">
+                <h5><i class="fas fa-question-circle"></i> <span data-en="Challenge" data-ar="التحدي">Challenge</span></h5>
+                <p data-en="                  Testing real-world REST APIs .
+Designing and executing positive and negative test cases for API endpoints.
+Validating HTTP methods
+"
+                   data-ar="اختبار واجهات برمجة تطبيقات REST حقيقية 
+تصميم وتنفيذ حالات اختبار إيجابية وسلبية لنقاط نهاية واجهة برمجة التطبيقات.
+التحقق من صحة طرق HTTP."               
+>
+                  Testing real-world REST APIs (ReqRes & Trello) using Postman.
+Designing and executing positive and negative test cases for API endpoints.
+Validating HTTP methods
+                </p>
+              </div>
+              <div class="car-block action">
+                <h5><i class="fas fa-cogs"></i> <span data-en="Action" data-ar="الإجراء">Action</span></h5>
+                <ul>
+                  <li data-en="Performed API Testing projects using Postman on ReqRes and Trello REST APIs." data-ar="• قمت بتنفيذ مشاريع اختبار واجهة برمجة التطبيقات باستخدام Postman على واجهات برمجة تطبيقات ReqRes و Trello REST.">Performed API Testing projects using Postman on ReqRes and Trello REST APIs.
+</li>
+                  <li data-en=" Designed and executed positive and negative test cases for API endpoints." data-ar="• تصميم وتنفيذ حالات اختبار إيجابية وسلبية لنقاط نهاية واجهة برمجة التطبيقات (API).">Designed and executed positive and negative test cases for API endpoints.
+</li>
+                  <li data-en="Validated HTTP methods (GET, POST, PUT, PATCH, DELETE), status codes, response bodies, headers, and response times." data-ar="تحقق من طرق HTTP التي تم التحقق منها (GET، POST، PUT، PATCH، DELETE)، ورموز الحالة، ونصوص الاستجابة، والعناوين، وأوقات الاستجابة.">Validated HTTP methods (GET, POST, PUT, PATCH, DELETE), status codes, response bodies, headers, and response times.
+
+</li>
+                  <li data-en="Tracked defects and verified bug fixes across iterations" data-ar="تتبعت العيوب وتحققت من إصلاح الأخطاء عبر التكرارات">Tracked defects and verified bug fixes across iterations</li>
+                  <li data-en="Automation Test Cases" data-ar="حالات اختبار الأتمتة">Automation Test Cases</li>
+                </ul>
+              </div>
+              <div class="car-block result">
+                <h5><i class="fas fa-check-circle"></i> <span data-en="Result" data-ar="النتيجة">Result</span></h5>
+                <p data-en="Achieved Excellent grade. The platform passed all quality gates with zero critical defects in the final release."
+                   data-ar="حصلت على تقدير ممتاز. اجتازت المنصة جميع بوابات الجودة بدون عيوب حرجة في الإصدار النهائي.">
+                  Achieved Excellent grade. The platform passed all quality gates with zero critical defects in the final release.
+                </p>
+              </div>
+            </div>
+            <div class="project__tags">
+              <span data-en="Manual Testing" data-ar="اختبار يدوي">Manual Testing</span>
+              <span data-en="Test Planning" data-ar="تخطيط الاختبار">Test Planning</span>
+              <span data-en="Bug Tracking" data-ar="تتبع الأخطاء">Bug Tracking</span>
+              <span data-en="API Testing" data-ar="اختبار API">API Testing</span>
+            </div>
+            </a>
+          </div>
+
+          <div class="project__card glow-card">
+            <div class="project__top">
+              <div class="project__icon-big"><img src="Damen.png"></div>
+              <div class="project__badges">
+                <span class="badge badge--purple" data-en="Current Role" data-ar="دور حالي">Current Role</span>
+              </div>
+            </div>
+            <h3 class="project__title" data-en="Payment Systems QC – Damen" data-ar="ضمان جودة أنظمة الدفع – ضامن">Payment Systems QC – Damen</h3>
+            <p class="project__subtitle" data-en="Prepaid - Postpaid Water | NFC Gas | ALES ETA" data-ar="مياه الدفع | غاز NFC | ALES ETA"> Prepaid | Postpaid Water | NFC Gas | ALES ETA</p>
+            <div class="car-grid">
+              <div class="car-block challenge">
+                <h5><i class="fas fa-question-circle"></i> <span data-en="Challenge" data-ar="التحدي">Challenge</span></h5>
+                <p data-en="Validating complex payment flows involving NFC cards, OTP verification, and CRM integrations across mobile and web platforms."
+                   data-ar="التحقق من تدفقات دفع معقدة تشمل بطاقات NFC والتحقق عبر OTP وتكاملات CRM عبر المنصات المحمولة والويب.">
+                  Validating complex payment flows involving NFC cards, OTP verification, and CRM integrations across mobile and web platforms.
+                </p>
+              </div>
+              <div class="car-block action">
+                <h5><i class="fas fa-cogs"></i> <span data-en="Action" data-ar="الإجراء">Action</span></h5>
+                <ul>
+                  <li data-en="End-to-end testing of Visa card, OTP, and NFC payment flows" data-ar="اختبار شامل لتدفقات الدفع بفيزا وOTP وNFC">End-to-end testing of Visa card, OTP, and NFC payment flows</li>
+                  <li data-en="CRM module & merchant app testing" data-ar="اختبار وحدة CRM وتطبيقات التجار">CRM module & merchant app testing</li>
+                  <li data-en="UAT for PTC FFA Prepaid - Postpaid Water domestic " data-ar="UAT لأتمتة المياه المسبقة الدفع المنزلية">UAT for PTC FFA Prepaid - Postpaid Water domestic automation</li>
+                  <li data-en="Agile sprint testing with BMT API validation" data-ar="اختبار سبرينت Agile مع التحقق من BMT API">Agile sprint testing with BMT API validation</li>
+                </ul>
+              </div>
+              <div class="car-block result">
+                <h5><i class="fas fa-check-circle"></i> <span data-en="Result" data-ar="النتيجة">Result</span></h5>
+                <p data-en="Ensured compliance with payment and security standards, reducing post-release defects significantly."
+                   data-ar="ضمنت الامتثال لمعايير الدفع والأمان، مما أدى إلى تقليل كبير في العيوب بعد الإصدار.">
+                  Ensured compliance with payment and security standards, reducing post-release defects significantly.
+                </p>
+              </div>
+            </div>
+            <div class="project__tags">
+              <span>API Testing</span>
+              <span data-en="NFC Payments" data-ar="مدفوعات NFC">NFC Payments</span>
+              <span>UAT</span>
+              <span>ClickUp</span>
+              <span>Agile</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Volunteering -->
+        <div class="volunteer__section">
+          <h3 class="volunteer__title"><i class="fas fa-hands-helping"></i> <span data-en="Volunteering & Extra-Curricular" data-ar="التطوع والأنشطة الإضافية">Volunteering & Extra-Curricular</span></h3>
+          <div class="volunteer__card glow-card">
+            <div class="volunteer__icon"><img src="error.jpg"></img></div>
+            <div>
+              <h4 data-en="ERROR TEAM – Web Team Member" data-ar="فريق ERROR – عضو فريق الويب">ERROR TEAM – Web Team Member</h4>
+              <p data-en="Attended in/out office technical and soft-skills competency-based events. Updated websites, managed tasks using brand briefs, and contributed to team leadership activities."
+                 data-ar="حضرت فعاليات المهارات التقنية والشخصية داخل وخارج المكتب. قمت بتحديث المواقع الإلكترونية وإدارة المهام باستخدام إرشادات العلامة التجارية والمساهمة في أنشطة قيادة الفريق.">
+                Attended in/out office technical and soft-skills competency-based events. Updated websites, managed tasks using brand briefs, and contributed to team leadership activities.
+              </p>
+              <div class="project__tags" style="margin-top:0.75rem;">
+                <span data-en="Web Development" data-ar="تطوير الويب">Web Development</span>
+                <span data-en="Leadership" data-ar="القيادة">Leadership</span>
+                <span data-en="Team Collaboration" data-ar="التعاون الجماعي">Team Collaboration</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <!-- ===== SERVICES ===== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-en="What I Offer" data-ar="ما أقدمه">What I Offer</span>
+          <h2 class="section__title"><span data-en="My " data-ar="">My </span><span class="gradient-text" data-en="Services" data-ar="خدماتي">Services</span></h2>
+          <p class="section__subtitle" data-en="Reliable quality assurance services tailored to help teams ship bug-free software with confidence." data-ar="خدمات ضمان جودة موثوقة مصممة لمساعدة الفرق على شحن برامج خالية من الأخطاء بثقة.">Reliable quality assurance services tailored to help teams ship bug-free software with confidence.</p>
+        </div>
+
+        <div class="services__grid">
+
+          <div class="service__card glow-card reveal">
+            <div class="service__icon-wrap">
+              <i class="fas fa-clipboard-check"></i>
+            </div>
+            <h3 class="service__title" data-en="Manual Testing" data-ar="الاختبار اليدوي">Manual Testing</h3>
+            <p class="service__desc" data-en="In-depth functional, regression, and exploratory testing to catch defects before they reach production." data-ar="اختبار وظيفي وانحدار واستكشافي معمّق للكشف عن العيوب قبل وصولها للإنتاج.">In-depth functional, regression, and exploratory testing to catch defects before they reach production.</p>
+            <ul class="service__features">
+              <li><i class="fas fa-check"></i> <span data-en="Test Case Design" data-ar="تصميم حالات الاختبار">Test Case Design</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="Bug Reporting & Tracking" data-ar="الإبلاغ عن الأخطاء وتتبعها">Bug Reporting & Tracking</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="Regression Cycles" data-ar="دورات الانحدار">Regression Cycles</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="UAT Support" data-ar="دعم اختبار القبول">UAT Support</span></li>
+            </ul>
+          </div>
+
+          <div class="service__card glow-card reveal">
+            <div class="service__icon-wrap">
+              <i class="fas fa-robot"></i>
+            </div>
+            <h3 class="service__title" data-en="Automation Testing" data-ar="الاختبار الآلي">Automation Testing</h3>
+            <p class="service__desc" data-en="Building robust automated test suites with Selenium to accelerate release cycles and ensure continuous quality." data-ar="بناء مجموعات اختبار آلية قوية باستخدام Selenium لتسريع دورات الإصدار وضمان الجودة المستمرة.">Building robust automated test suites with Selenium to accelerate release cycles and ensure continuous quality.</p>
+            <ul class="service__features">
+              <li><i class="fas fa-check"></i> <span data-en="Selenium WebDriver" data-ar="Selenium WebDriver">Selenium WebDriver</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="Java / Python Scripts" data-ar="نصوص Java / Python">Java / Python Scripts</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="IntelliJ IDEA Setup" data-ar="إعداد IntelliJ IDEA">IntelliJ IDEA Setup</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="CI-Ready Test Suites" data-ar="مجموعات اختبار جاهزة لـ CI">CI-Ready Test Suites</span></li>
+            </ul>
+          </div>
+
+          <div class="service__card glow-card reveal">
+            <div class="service__icon-wrap">
+              <i class="fas fa-plug"></i>
+            </div>
+            <h3 class="service__title" data-en="API Testing" data-ar="اختبار API">API Testing</h3>
+            <p class="service__desc" data-en="Comprehensive REST API validation using Postman to ensure endpoints behave correctly under all scenarios." data-ar="التحقق الشامل من REST API باستخدام Postman لضمان أن نقاط النهاية تعمل بشكل صحيح في جميع السيناريوهات.">Comprehensive REST API validation using Postman to ensure endpoints behave correctly under all scenarios.</p>
+            <ul class="service__features">
+              <li><i class="fas fa-check"></i> <span data-en="Postman Collections" data-ar="مجموعات Postman">Postman Collections</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="Request / Response Validation" data-ar="التحقق من الطلبات والاستجابات">Request / Response Validation</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="Status Code Testing" data-ar="اختبار أكواد الحالة">Status Code Testing</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="Auth & Security Checks" data-ar="فحوصات المصادقة والأمان">Auth & Security Checks</span></li>
+            </ul>
+          </div>
+
+          <div class="service__card glow-card reveal">
+            <div class="service__icon-wrap">
+              <i class="fas fa-globe"></i>
+            </div>
+            <h3 class="service__title" data-en="Cross-Browser Testing" data-ar="اختبار المتصفحات">Cross-Browser Testing</h3>
+            <p class="service__desc" data-en="Ensuring your web application looks and functions flawlessly across Chrome, Firefox, Safari, and Edge." data-ar="ضمان أن تطبيق الويب الخاص بك يبدو ويعمل بشكل مثالي عبر Chrome وFirefox وSafari وEdge.">Ensuring your web application looks and functions flawlessly across Chrome, Firefox, Safari, and Edge.</p>
+            <ul class="service__features">
+              <li><i class="fas fa-check"></i> <span data-en="Multi-Browser Execution" data-ar="تشغيل متعدد المتصفحات">Multi-Browser Execution</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="PMG Tool Testing" data-ar="اختبار بأداة PMG">PMG Tool Testing</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="UI Consistency Checks" data-ar="فحوصات اتساق الواجهة">UI Consistency Checks</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="Detailed Report" data-ar="تقرير مفصل">Detailed Report</span></li>
+            </ul>
+          </div>
+
+          <div class="service__card glow-card reveal">
+            <div class="service__icon-wrap">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h3 class="service__title" data-en="Mobile App Testing" data-ar="اختبار تطبيقات الجوال">Mobile App Testing</h3>
+            <p class="service__desc" data-en="End-to-end quality validation for Android and iOS apps including payment flows and NFC functionality." data-ar="التحقق الشامل من جودة تطبيقات Android وiOS بما في ذلك تدفقات الدفع ووظائف NFC.">End-to-end quality validation for Android and iOS apps including payment flows and NFC functionality.</p>
+            <ul class="service__features">
+              <li><i class="fas fa-check"></i> <span data-en="Android & iOS" data-ar="Android وiOS">Android & iOS</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="Payment Flow Validation" data-ar="التحقق من تدفق الدفع">Payment Flow Validation</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="NFC & OTP Testing" data-ar="اختبار NFC و OTP">NFC & OTP Testing</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="Performance Testing" data-ar="اختبار الأداء">Performance Testing</span></li>
+            </ul>
+          </div>
+
+          <div class="service__card glow-card reveal">
+            <div class="service__icon-wrap">
+              <i class="fas fa-file-alt"></i>
+            </div>
+            <h3 class="service__title" data-en="QC Documentation" data-ar="توثيق ضمان الجودة">QC Documentation</h3>
+            <p class="service__desc" data-en="Professional test plans, detailed bug reports, and clear QC documentation to maintain quality standards." data-ar="خطط اختبار احترافية وتقارير أخطاء مفصلة وتوثيق QC واضح للحفاظ على معايير الجودة.">Professional test plans, detailed bug reports, and clear QC documentation to maintain quality standards.</p>
+            <ul class="service__features">
+              <li><i class="fas fa-check"></i> <span data-en="Test Plan Writing" data-ar="كتابة خطة الاختبار">Test Plan Writing</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="Test Case Sheets" data-ar="أوراق حالات الاختبار">Test Case Sheets</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="Bug Report Templates" data-ar="قوالب تقرير الأخطاء">Bug Report Templates</span></li>
+              <li><i class="fas fa-check"></i> <span data-en="Jira / ClickUp Management" data-ar="إدارة Jira / ClickUp">Jira / ClickUp Management</span></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+       <!-- ===== FEEDBACK ===== -->
+    <section class="section" id="feedback">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-en="What People Say" data-ar="ماذا يقولون">What People Say</span>
+          <h2 class="section__title"><span data-en="Client " data-ar="آراء ">Client </span><span class="gradient-text" data-en="Testimonials" data-ar="العملاء">Testimonials</span></h2>
+          <p class="section__subtitle" data-en="Kind words from colleagues and clients I've had the pleasure of working with." data-ar="كلمات طيبة من الزملاء والعملاء الذين أسعدني التعاون معهم.">Kind words from colleagues and clients I've had the pleasure of working with.</p>
+        </div>
+        <div class="feedback__grid">
+          <div class="feedback__card glow-card reveal">
+            <div class="feedback__quote-icon"><i class="fas fa-quote-left"></i></div>
+            <p class="feedback__text" data-en="Nadeen is a highly motivated and talented individual who consistently delivers high-quality work. She excels in software testing, demonstrating a strong work ethic and a keen attention to detail." data-ar=
+            "
+            نادين شخصية طموحة وموهوبة للغاية، وتقدم دائمًا أعمالاً عالية الجودة. إنها تتفوق في مجال اختبار البرمجيات (Software Testing)، وتتميز بأخلاقيات عمل قوية واهتمام دقيق بالتفاصيل.">Nadeen is a highly motivated and talented individual who consistently delivers high-quality work. She excels in software testing, demonstrating a strong work ethic and a keen attention to detail.</p>
+            <div class="feedback__stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <div class="feedback__author">
+              <div class="feedback__avatar" style="background: linear-gradient(135deg,#a855f7,#7c3aed)">
+                <i class="fas fa-user-tie"></i>
+              </div>
+              <div class="feedback__author-info">
+                <span class="feedback__name">Aya Elzeiny</span>
+                <span class="feedback__role" data-en="Software Tester - Global Data Scientists (GDS)" data-ar="مختبرة برمجيات  –  جلوبال داتا ساينتستس">Software Tester - Global Data Scientists (GDS)</span>
+              </div>
+              <a href="https://www.linkedin.com/in/aya-elzeiny-1192081b5?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="feedback__linkedin" aria-label="LinkedIn Profile">
+                <i class="fab fa-linkedin"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== CONTACT ===== -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-en="Get In Touch" data-ar="تواصل معي">Get In Touch</span>
+          <h2 class="section__title"><span data-en="Let's " data-ar="لنتحدث ">Let's </span><span class="gradient-text" data-en="Talk" data-ar=" معا">Talk</span></h2>
+                      <p class="contact__tagline"
+              data-en="Have a project that needs quality testing? Let's build something reliable together."
+              data-ar="هل لديك مشروع يحتاج إلى اختبار جودة؟ لنبنِ شيئاً موثوقاً معاً.">
+              Have a project that needs quality testing? Let's build something reliable together.
+            </p>
+        </div>
+        <div class="contact__grid">
+          <div class="contact__info">
+
+            <div class="contact__links">
+              <a href="mailto:nadeenmohamed15@gmail.com" class="contact__link-item" id="contact-email">
+                <div class="contact__link-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <span class="contact__link-label" data-en="Email" data-ar="البريد الإلكتروني">Email</span>
+                  <span class="contact__link-val">nadeenmohamed15@gmail.com</span>
+                </div>
+              </a>
+              <a href="tel:+201001235698" class="contact__link-item" id="contact-phone">
+                <div class="contact__link-icon"><i class="fas fa-phone"></i></div>
+                <div>
+                  <span class="contact__link-label" data-en="Phone" data-ar="الهاتف">Phone</span>
+                  <span class="contact__link-val">+02 01032283849 </span>
+                </div>
+              </a>
+              <a href=" https://wa.me/message/CCYKAKQE6OAKG1" target="_blank" class="contact__link-item" id="contact-linkedin">
+                <div class="contact__link-icon"><i class="fab fa-whatsapp"></i></div>
+                <div>
+                  <span class="contact__link-label">Whatsapp
+                  </span>
+                  <span class="contact__link-val">Nadein Mostafa</span>
+                </div>
+              </a>
+              </a>
+              <a href="https://www.linkedin.com/in/nadein-mostafa85/" target="_blank" class="contact__link-item" id="contact-linkedin">
+                <div class="contact__link-icon"><i class="fab fa-linkedin-in"></i></div>
+                <div>
+                  <span class="contact__link-label">LinkedIn</span>
+                  <span class="contact__link-val">Nadein Mostafa</span>
+                </div>
+              </a>
+              <a href="https://github.com/Nadeen-MO306" target="_blank" class="contact__link-item" id="contact-github">
+                <div class="contact__link-icon"><i class="fab fa-github"></i></div>
+                <div>
+                  <span class="contact__link-label">GitHub</span>
+                  <span class="contact__link-val">Nadein Mohamed</span>
+                </div>
+              </a>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__col">
+        <p class="footer__cta"
+          data-en="Ready to collaborate? Let's ensure your software meets the highest quality standards."
+          data-ar="مستعد للتعاون؟ لنضمن أن برنامجك يلبي أعلى معايير الجودة.">
+          Ready to collaborate? Let's ensure your software meets the highest quality standards.
+        </p>
+        <a href="mailto:nadeenmohamed15@gmail.com" class="btn btn--primary " data-en="Hire Me" data-ar="وظفيني">Hire Me</a>
+      </div>
+      <div class="footer__col footer__center">
+        <a href="#home" class="footer__logo">
+          <span class="logo-bracket">&lt;</span><span data-en="Nadeen" data-ar="نادين">Nadeen</span><span class="logo-bracket">/&gt;</span>
+        </a>
+        <div class="footer__socials">
+          <a href="mailto:nadeenmohamed15@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://www.linkedin.com/in/nadein-mostafa85/" target="_blank" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/Nadeen-M2396" target="_blank" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="tel:+201001235698" class="social-link" aria-label="Phone"><i class="fas fa-phone"></i></a>
+        </div>
+        <p class="footer__copy" data-en="© 2026 Nadeen Mohamed. All rights reserved." data-ar="© 2026 نادين محمد. جميع الحقوق محفوظة.">© 2026 Nadeen Mohamed. All rights reserved.</p>
+      </div>
+      <div class="footer__col footer__right">
+        <h4 data-en="Nadeen Mohamed" data-ar="نادين محمد">Nadeen Mohamed</h4>
+        <p data-en="Software Tester & QC Engineer based in Tanta, Egypt. Passionate about quality, reliability, and detail-driven testing."
+           data-ar="مهندسة اختبار برمجيات وضمان جودة مقيمة في طنطا، مصر. شغوفة بالجودة والموثوقية والاختبار القائم على التفاصيل.">
+          Software Tester & QC Engineer based in Tanta, Egypt. Passionate about quality, reliability, and detail-driven testing.
+        </p>
+       
+      </div>
+    </div>
+  </footer>
+    <!-- Scroll To Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
